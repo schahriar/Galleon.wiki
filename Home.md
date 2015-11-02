@@ -2,7 +2,7 @@
 
 ### Table of Contents
 * #### Requirements
-    * [Brief](/Requirements)
+    * [Brief](./Requirements)
     * FQDN (Fully Qualified Domain Name)
     * DNS/MX
     * Database
