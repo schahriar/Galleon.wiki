@@ -2,9 +2,9 @@
 
 ### Table of Contents
 * #### Requirements
-    * [Brief](./Requirements)
-    * FQDN (Fully Qualified Domain Name)
-    * DNS/MX
+    * [Brief](https://github.com/schahriar/Galleon/wiki/Requirements)
+    * [FQDN (Fully Qualified Domain Name)](https://github.com/schahriar/Galleon/wiki/DNS,-FQDN-&-PTR-Records#fully-qualified-domain-name)
+    * [DNS/MX](https://github.com/schahriar/Galleon/wiki/DNS,-FQDN-&-PTR-Records#mx-records)
     * Database
 
 * #### Installation
@@ -31,5 +31,5 @@
 
 * #### Production
     * Brief
-    * PTR Records
+    * [PTR Records](https://github.com/schahriar/Galleon/wiki/DNS,-FQDN-&-PTR-Records#ptr-records)
     * Diagnostics
